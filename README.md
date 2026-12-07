@@ -1,5 +1,5 @@
 # Some-Financial-Simulation9000
-![Static Badge](https://img.shields.io/badge/Status-On_Development-green)
+![Static Badge](https://img.shields.io/badge/Status-Not_Active-red)
 ## Description
 Some project for early semester collage
 
