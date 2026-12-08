@@ -1,12 +1,13 @@
 # Some-Financial-Simulation9000
 ![Static Badge](https://img.shields.io/badge/Status-Not_Active-red)
 ## Description
-Some project for early semester collage
-Riziek Kusuma
-Muhammad Irfan Alifuddin
-Raisya Rizkia Syahputri
-M. Rifki Zarmi Nikardo
-Rafif Ramadhan
+Some project for early semester collage <br>
+## Inderect Contributor
+Riziek Kusuma <br>
+Muhammad Irfan Alifuddin <br>
+Raisya Rizkia Syahputri <br>
+M. Rifki Zarmi Nikardo <br>
+Rafif Ramadhan <br>
 
 
 ## Screenshot
